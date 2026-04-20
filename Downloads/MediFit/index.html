@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medication Reminder</title>
+    <meta name="description" content="A sleek medication reminder web app with beautiful design and local storage." />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Medication Reminder</h1>
+            <p>Stay on top of your meds with a beautiful, simple UI.</p>
+        </header>
+        <section class="reminder-section">
+            <form id="reminder-form" class="reminder-form">
+                <input type="text" id="med-name" placeholder="Medication name" required />
+                <input type="time" id="med-time" required />
+                <button type="submit">Add Reminder</button>
+            </form>
+            <ul id="reminder-list" class="reminder-list"></ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
